@@ -23,3 +23,7 @@ stream 模块：
 * $tcpinfo_up_snd_cwnd: upstream 的 TCP 发送窗口大小
 * $tcpinfo_up_rcv_space: upstream 的 TCP 接收缓冲大小
 * $tcpinfo_up_total_retrans: upstream 的 TCP 重传数量
+
+新增的 Nginx Directive
+
+* tcp_cong_select on|off;  启用或关闭智能 TCP 拥塞算法选择。
