@@ -26,4 +26,8 @@ stream 模块：
 
 # 新增的 Nginx Directive
 
-* tcp_cong_select on|off;  启用或关闭智能 TCP 拥塞算法选择。
+* tcp_cong_select on|off;  
+启用或关闭智能 TCP 拥塞算法选择。
+默认：off
+上下文：http, server, location
+
